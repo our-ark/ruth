@@ -1,16 +1,23 @@
 # Ruth
 
-**One Agent, Anywhere: Personal Agents Accompanying Users Across Applications.**
+**One Agent, Anywhere: Personal Agents Accompanying Users Across Applications**
+
+[Paper (alphaXiv)](https://www.alphaxiv.org/abs/2612.personal-agents-across-applications) · [DOI](https://doi.org/10.83249/h4h9-6370) · [Demo](https://www.youtube.com/watch?v=onO0yoVqc_s) · [UAAP Protocol](protocol/README.md) · [Reproducibility](https://github.com/our-ark/ruth/tree/one-agent-anywhere-v1/examples/shopping/replay)
+
+Ruth is the open-source reference implementation of *One Agent, Anywhere*.
+You can ask Ruth to find shoes in Telegram, compare pairs with her on
+DAYFORM and STRIDE, and ask her to place a simulated order, all in one
+conversation.
 
 Ruth is an independently versioned personal agent descended from
 [Enoch](https://github.com/our-ark/enoch), created with
 [Genesis](https://github.com/our-ark/genesis). This repository contains her
-software body; each local instance has its own private state.
+software body. Each local instance has its own private state.
 
-Ruth is the reference personal agent for **UAAP — User–Agent–App Protocol**.
+Ruth implements the **User–Agent–App Protocol (UAAP)**.
 UAAP enables collaboration among users, their persistent personal agents, and
 applications through **message delivery and context exchange**. The personal
-agent maintains continuity; applications retain domain authority; the user
+agent maintains continuity, applications retain domain authority, and the user
 governs their collaboration.
 
 The local shopping prototype connects two mock stores through the shared
@@ -180,3 +187,18 @@ This is a research prototype. The reference app server is intended for local,
 single-account use, and all shopping orders are simulated. See the
 [SDK deployment boundary](libraries/app-sdk/README.md) before adapting it to a
 hosted service.
+
+## Citation
+
+If you use Ruth or UAAP in your research, please cite the [position paper](https://www.alphaxiv.org/abs/2612.personal-agents-across-applications).
+
+```bibtex
+@misc{2612.personal-agents-across-applications,
+  title     = {One Agent, Anywhere: Personal Agents Accompanying Users Across Applications},
+  author    = {Gary Zhao and Roy Zhao and Rich Yin and Yuhang An and Andy Luo},
+  year      = {2026},
+  publisher = {alphaXiv},
+  doi       = {10.83249/h4h9-6370},
+  url       = {https://www.alphaxiv.org/abs/2612.personal-agents-across-applications}
+}
+```
