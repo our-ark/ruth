@@ -1,0 +1,58 @@
+{
+  "disclosure_check": {
+    "delivered_text": "Your budget is $120 and you walk to work.",
+    "share_preferences": false,
+    "shared_context": {},
+    "store": "stride"
+  },
+  "distinct_order_keys": 1,
+  "later_activity_product": "day-one-lite",
+  "message_product": "arc-01",
+  "order_requests": 2,
+  "price_difference_cents": 990,
+  "prior_product": "day-one",
+  "receipt": {
+    "app_id": "dayform",
+    "currency": "USD",
+    "product_id": "day-one",
+    "simulated": true,
+    "size": "9",
+    "status": "confirmed",
+    "total_cents": 10780
+  },
+  "receipt_notifications_to_stub": 1,
+  "reply_ids_by_store": {
+    "dayform": [
+      "A",
+      "C"
+    ],
+    "stride": [
+      "B"
+    ]
+  },
+  "runtime_sessions": 1,
+  "shared_context": {
+    "dayform": {},
+    "stride": {
+      "budget_cents": 12000,
+      "purpose": "walk to work",
+      "size": "9"
+    }
+  },
+  "stored_orders": 1,
+  "telegram_only": {
+    "browser_sessions": 0,
+    "receipt": {
+      "app_id": "dayform",
+      "currency": "USD",
+      "product_id": "day-one",
+      "simulated": true,
+      "size": "9",
+      "status": "confirmed",
+      "total_cents": 10780
+    },
+    "receipt_returned_in_chat": true,
+    "runtime_sessions": 1,
+    "stored_orders": 1
+  }
+}
