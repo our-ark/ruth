@@ -1,0 +1,943 @@
+{
+  "n": 64,
+  "outcomes": {
+    "catalog_cents": {
+      "arc-01": 9790,
+      "arc-02": 12320,
+      "day-one": 10780,
+      "day-one-lite": 8580
+    },
+    "foreground_wrong_route": 32,
+    "latest_wrong_cheaper_pair": 16,
+    "latest_wrong_difference": 32,
+    "observed_wrong_route": 0
+  },
+  "traces": [
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one",
+      "first_cents": 10780,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-01",
+      "second_cents": 9790,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "day-one-lite",
+      "first_cents": 8580,
+      "first_store": "dayform",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "stride",
+      "second": "arc-02",
+      "second_cents": 12320,
+      "source": "stride"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-01",
+      "first_cents": 9790,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one",
+      "second_cents": 10780,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-01"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "dayform",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    },
+    {
+      "first": "arc-02",
+      "first_cents": 12320,
+      "first_store": "stride",
+      "foreground": "stride",
+      "latest": {
+        "dayform": "day-one-lite",
+        "stride": "arc-02"
+      },
+      "reply_store": "dayform",
+      "second": "day-one-lite",
+      "second_cents": 8580,
+      "source": "dayform"
+    }
+  ],
+  "views": {
+    "first_and_latest": {
+      "distinct_targets_per_group": [
+        2
+      ],
+      "exact_pair_ceiling": 32,
+      "groups": 32
+    },
+    "first_and_snapshot": {
+      "distinct_targets_per_group": [
+        1
+      ],
+      "exact_pair_ceiling": 64,
+      "groups": 8
+    },
+    "first_only": {
+      "distinct_targets_per_group": [
+        2
+      ],
+      "exact_pair_ceiling": 32,
+      "groups": 4
+    },
+    "question_snapshot_only": {
+      "distinct_targets_per_group": [
+        2
+      ],
+      "exact_pair_ceiling": 32,
+      "groups": 4
+    }
+  }
+}

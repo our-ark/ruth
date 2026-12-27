@@ -1,10 +1,23 @@
 # One Agent, Anywhere
 
-This replay accompanies *One Agent, Anywhere: Personal Agents Accompanying Users Across Applications*. It runs the two purchase paths and the separate disclosure check in Section 3. The code under test is [Ruth at c7cb77b](https://github.com/our-ark/ruth/tree/c7cb77b71f1e41a9cbfd89f29ce4886fb386bbb5). This snapshot adds only the replay, its expected output and these instructions.
+This directory contains two sets of checks for *One Agent, Anywhere: Personal Agents Accompanying Users Across Applications*. Both use [Ruth at c7cb77b](https://github.com/our-ark/ruth/tree/c7cb77b71f1e41a9cbfd89f29ce4886fb386bbb5). The [original preprint package](https://github.com/our-ark/ruth/tree/one-agent-anywhere-v1/examples/shopping/replay) remains available separately.
 
-## Run from this snapshot
+- **AGORA draft.** [Run the 64 cross-store traces](AGORA.md), inspect [the generator](selection.py) and [its output](selection.json), or [audit all checks](check.py).
+- **Preprint.** [The purchase and disclosure script](shopping.py) runs two purchase paths and a separate disclosure check against [these expected results](shopping.json).
 
-Use Python 3.12 on macOS or Linux. We ran the checks with Python 3.12.14. From the root of this repository at the artifact revision, run
+## Run everything
+
+From the repository root on macOS or Linux with Python 3.12, run
+
+```sh
+python3 -BS examples/shopping/replay/check.py --replay --root .
+```
+
+Omit both options to audit the saved JSON without opening local sockets.
+
+## Run only the original shopping replays
+
+The preprint used Python 3.12.14. From the repository root, run
 
 ```sh
 python3 -BS examples/shopping/replay/shopping.py . > observed-shopping.json
